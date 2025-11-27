@@ -1,0 +1,25 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/Blueprints/Interfaces/BPI_Damageable.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/Blueprints/Components/AC_Health.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/UI/WBP_PlayerHUD.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/UI/WBP_HealthBar.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/Blueprints/PlayerControlers/BP_ThirdPersonPlayerController.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/Blueprints/PlayerStates/BP_PlayerState.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/Blueprints/GameModes/BP_ThirdPersonGameMode.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/Blueprints/Pawns_Characters/Player/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/Blueprints/BP_GameInstance.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/Blueprints/Actors/BP_BasePickup.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/Game/Blueprints/Actors/BP_HealthPickup_Child.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/__ExternalActors__/Game/Maps/Lvl_ThirdPerson/3/ZA/O2F5BYSESG25E2BENBHT3H.uasset",
+				"C:/Users/natha/Desktop/Cegep/session_3/TIM/Jeux Video III/ProjetSystemeVie/Content/__ExternalActors__/Game/Maps/Lvl_ThirdPerson/A/KG/QGHV6CTVYRFX6LU1FDLIOS.uasset",
+				"C:/Program Files/Epic Games/UE_5.6/Engine/Content/VREditor/BasicMeshes/M_Floor_01.uasset"
+			]
+		}
+	]
+}
